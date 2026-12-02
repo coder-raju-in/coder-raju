@@ -1,3 +1,4 @@
+
 /* Basic Reset */
 
 * {
@@ -21,7 +22,7 @@ body {
 /* Colors */
 
 .green {
-    color: #10b981;
+    color: #00CFFF;
 }
 
 
@@ -46,7 +47,7 @@ body {
 }
 
 .logo-icon {
-    color: #10b981;
+    color: #00CFFF;
     margin-right: 5px;
 }
 
@@ -63,7 +64,7 @@ body {
 }
 
 .nav a:hover {
-    color: #10b981;
+    color: #00CFFF;
 }
 
 .menu-btn {
@@ -89,7 +90,7 @@ body {
     background:
         radial-gradient(
             ellipse at top,
-            rgba(16, 185, 129, 0.10),
+            rgba(0, 207, 255, 0.10),
             transparent 60%
         );
 }
@@ -116,7 +117,7 @@ body {
     width: 8px;
     height: 8px;
     border-radius: 50%;
-    background: #10b981;
+    background: #00CFFF;
 }
 
 .hero h1 {
@@ -134,7 +135,7 @@ body {
 .hero-line {
     width: 80px;
     height: 3px;
-    background: #10b981;
+    background: #00CFFF;
     margin: 30px auto;
     border-radius: 10px;
 }
@@ -177,7 +178,7 @@ body {
 }
 
 .window-dots span:first-child {
-    background: #10b981;
+    background: #00CFFF;
 }
 
 .code-content {
@@ -200,7 +201,7 @@ body {
 }
 
 .code-green {
-    color: #10b981;
+    color: #00CFFF;
 }
 
 
@@ -296,4 +297,4 @@ body {
     .footer {
         padding: 25px 5%;
     }
-  }
+}
