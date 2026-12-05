@@ -1,8 +1,10 @@
+
 # Security Policy
 
 ## Supported Versions
 
-CODER RAJU.in is currently under development.
+CODER RAJU.in is an educational website and
+development project.
 
 | Version | Supported |
 | ------- | --------- |
@@ -10,8 +12,24 @@ CODER RAJU.in is currently under development.
 
 ## Reporting a Vulnerability
 
-If you discover a security issue in this project, please report it privately through GitHub.
+If you discover a security vulnerability or
+potential security issue related to CODER RAJU.in,
+please report it privately through GitHub.
 
-Please do not publish security vulnerabilities publicly before they have been reviewed.
+Please avoid publicly sharing sensitive security
+details before the issue has been reviewed.
 
-I will review reported issues and provide an update when possible.
+When reporting an issue, include:
+
+- A clear description of the issue.
+- The affected page or feature.
+- Steps to reproduce the issue, if possible.
+- Any relevant screenshots or information.
+
+## Security Updates
+
+Security reports will be reviewed when possible.
+Fixes and updates may be published through the
+project repository.
+
+Thank you for helping keep CODER RAJU.in safe.
