@@ -528,14 +528,4 @@ body {
     .hero h1 {
     text-align: center;
     }
-
-    /* Center Main CODER RAJU.in Heading */
-
-.hero-content h1 {
-    display: block !important;
-    width: 100% !important;
-    text-align: center !important;
-    margin-left: auto !important;
-    margin-right: auto !important;
-}
 }
