@@ -1,15 +1,163 @@
 
 /* ============================= */
-/* CODER RAJU.in - New Sections */
+/* CODER RAJU.in - Complete CSS  */
 /* ============================= */
+
+/* BASIC RESET */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #07111d;
+    color: #ffffff;
+    font-family: Arial, Helvetica, sans-serif;
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+.green {
+    color: #00CFFF;
+}
+
+
+/* ============================= */
+/* HEADER */
+/* ============================= */
+
+.header {
+    width: 100%;
+    min-height: 75px;
+    padding: 15px 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #07111d;
+    border-bottom: 1px solid #162637;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 23px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.logo-icon {
+    color: #00CFFF;
+}
+
+.nav {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+}
+
+.nav a {
+    color: #b8c5d4;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.nav a:hover {
+    color: #00CFFF;
+}
+
+.menu-btn {
+    display: none;
+    background: transparent;
+    border: 1px solid #1d3447;
+    color: #00CFFF;
+    font-size: 24px;
+    padding: 5px 10px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+
+/* ============================= */
+/* HERO SECTION */
+/* ============================= */
+
+.hero {
+    min-height: 620px;
+    padding: 100px 7%;
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    align-items: center;
+    gap: 55px;
+    background:
+        radial-gradient(
+            circle at 80% 40%,
+            rgba(0, 207, 255, 0.10),
+            transparent 35%
+        );
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.status {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    color: #00CFFF;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 25px;
+}
+
+.status-dot {
+    width: 8px;
+    height: 8px;
+    background: #00CFFF;
+    border-radius: 50%;
+    box-shadow: 0 0 12px #00CFFF;
+}
+
+.hero h1 {
+    font-size: clamp(38px, 6vw, 65px);
+    line-height: 1.15;
+    margin-bottom: 20px;
+}
+
+.subtitle {
+    color: #ffffff;
+    font-size: 22px;
+    margin-bottom: 20px;
+}
 
 .hero-description {
     max-width: 650px;
-    margin: 20px auto;
+    margin: 20px 0;
     color: #b8c5d4;
     font-size: 15px;
     line-height: 1.8;
 }
+
+.hero-line {
+    width: 75px;
+    height: 3px;
+    background: #00CFFF;
+    margin: 25px 0;
+}
+
+
+/* MAIN BUTTON */
 
 .main-btn {
     display: inline-block;
@@ -28,9 +176,90 @@
     transform: translateY(-2px);
 }
 
+
+/* ============================= */
+/* CODE BOX */
+/* ============================= */
+
+.code-box {
+    width: 100%;
+    max-width: 470px;
+    margin: auto;
+    background: #0b1725;
+    border: 1px solid #1d3447;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 15px 45px rgba(0, 0, 0, 0.25);
+}
+
+.code-header {
+    min-height: 48px;
+    padding: 12px 18px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #101e2e;
+    border-bottom: 1px solid #1d3447;
+    color: #8293a5;
+    font-size: 12px;
+}
+
+.window-dots {
+    display: flex;
+    gap: 6px;
+}
+
+.window-dots span {
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    background: #00CFFF;
+}
+
+.window-dots span:nth-child(2) {
+    background: #f0c674;
+}
+
+.window-dots span:nth-child(3) {
+    background: #70d6a5;
+}
+
+.code-content {
+    padding: 25px;
+    color: #ffffff;
+    font-family: Consolas, monospace;
+    font-size: 14px;
+    line-height: 2.4;
+}
+
+.code-content p {
+    margin-bottom: 5px;
+}
+
+.indent {
+    padding-left: 25px;
+}
+
+.code-gray {
+    color: #8293a5;
+}
+
+.code-purple {
+    color: #c792ea;
+}
+
+.code-green {
+    color: #70d6a5;
+}
+
+
+/* ============================= */
+/* CONTENT SECTIONS */
+/* ============================= */
+
 .content-section {
     padding: 75px 7%;
-    scroll-margin-top: 30px;
+    scroll-margin-top: 85px;
 }
 
 .section-heading {
@@ -58,6 +287,9 @@
     font-size: 14px;
     line-height: 1.7;
 }
+
+
+/* CONTENT CARD */
 
 .content-card {
     background: #0b1725;
@@ -93,6 +325,11 @@
     font-size: 14px;
     margin-bottom: 8px;
 }
+
+
+/* ============================= */
+/* COURSE & PROJECT GRID */
+/* ============================= */
 
 .card-grid {
     display: grid;
@@ -135,6 +372,9 @@
     margin-top: 25px;
 }
 
+
+/* CONTACT */
+
 .contact-card {
     max-width: 650px;
     margin: auto;
@@ -143,6 +383,30 @@
 
 .contact-card .main-btn {
     margin-top: 12px;
+}
+
+
+/* ============================= */
+/* FOOTER */
+/* ============================= */
+
+.footer {
+    padding: 45px 7% 25px;
+    text-align: center;
+    background: #0b1725;
+    border-top: 1px solid #162637;
+}
+
+.footer-logo {
+    font-size: 22px;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.footer > p {
+    color: #8293a5;
+    font-size: 13px;
+    line-height: 1.8;
 }
 
 .footer-links {
@@ -169,10 +433,77 @@
     font-size: 13px;
 }
 
+.copyright {
+    margin-top: 25px;
+    padding-top: 18px;
+    border-top: 1px solid #1d3447;
+}
 
-/* Mobile Responsive */
+
+/* ============================= */
+/* MOBILE RESPONSIVE */
+/* ============================= */
 
 @media (max-width: 768px) {
+
+    .header {
+        min-height: 65px;
+        padding: 12px 5%;
+    }
+
+    .logo {
+        font-size: 19px;
+    }
+
+    .menu-btn {
+        display: block;
+    }
+
+    .nav {
+        display: none;
+        position: absolute;
+        top: 65px;
+        left: 0;
+        width: 100%;
+        padding: 20px 5%;
+        background: #0b1725;
+        border-bottom: 1px solid #1d3447;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+    }
+
+    .nav.active {
+        display: flex;
+    }
+
+    .nav a {
+        font-size: 15px;
+        width: 100%;
+    }
+
+    .hero {
+        min-height: auto;
+        padding: 75px 5%;
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .hero h1 {
+        font-size: 40px;
+    }
+
+    .subtitle {
+        font-size: 19px;
+    }
+
+    .hero-description {
+        font-size: 14px;
+    }
+
+    .code-box {
+        max-width: 100%;
+    }
 
     .content-section {
         padding: 55px 5%;
@@ -186,12 +517,11 @@
         padding: 22px;
     }
 
-    .hero-description {
-        font-size: 14px;
+    .footer {
+        padding: 35px 5% 20px;
     }
 
     .footer-links {
         gap: 14px;
     }
-
 }
