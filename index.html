@@ -1,342 +1,552 @@
 
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>CODER RAJU.in | Learn Coding & Build Projects</title>
+    <title>CODER RAJU.in | Learn, Play & Explore</title>
 
-    <meta name="description" content="CODER RAJU.in is a learning platform for beginners to explore HTML, CSS, JavaScript, Python and practical coding projects.">
-
-    <meta name="keywords" content="CODER RAJU, HTML tutorial, CSS tutorial, JavaScript, Python, coding projects">
-
+    <meta name="description" content="CODER RAJU.in - Learn coding, play free games, explore quizzes and improve your knowledge.">
+    <meta name="keywords" content="CODER RAJU, coding, quiz, games, education, programming">
     <meta name="author" content="CODER RAJU.in">
     <meta name="robots" content="index, follow">
     <meta name="theme-color" content="#07111d">
 
-    <meta name="google-site-verification" content="lRTTAsGKZVFNlR5AqzpQ_URLOdBbqajREy70EGECTVI">
-
     <link rel="canonical" href="https://coder-raju-in.github.io/coder-raju/">
+    <link rel="manifest" href="manifest.json">
     <link rel="stylesheet" href="css/style.css">
-    <script type="application/ld+json">
-  {
-        "@context": "https://schema.org",
-        "@type": "Organization",
-        "name": "CODER RAJU.in",
-        "url": "https://coder-raju-in.github.io/coder-raju/",
-        "sameAs": [
-        "https://www.instagram.com/coder_raju.in/",
-        "https://github.com/coder-raju-in"
-        ]
-  }
-    </script>
+
+    <link rel="icon" href="assets/icons/icon-192.png">
+    <link rel="apple-touch-icon" href="assets/icons/icon-192.png">
+
+    <meta property="og:title" content="CODER RAJU.in">
+    <meta property="og:description" content="Your Platform. Your Future.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://coder-raju-in.github.io/coder-raju/">
 
 </head>
 
 <body>
 
+<!-- HEADER -->
+
 <header class="header">
 
-    <a href="#home" class="logo">
+    <a href="index.html" class="logo">
         <span class="logo-icon">&lt;/&gt;</span>
         CODER <span class="green">RAJU.in</span>
     </a>
 
-    <button class="menu-btn" id="menuBtn"
-        aria-label="Open menu" aria-expanded="false">
-        ☰
-    </button>
-
     <nav class="nav" id="nav">
-        <a href="#home">Home</a>
-        <a href="#about">About</a>
-        <a href="#courses">Courses</a>
-        <a href="#projects">Projects</a>
-        <a href="#contact">Contact</a>
+
+        <a href="#home" data-en="Home" data-bn="হোম">Home</a>
+
+        <a href="games.html" data-en="Games" data-bn="গেমস">Games</a>
+
+        <a href="quiz.html" data-en="Quiz" data-bn="কুইজ">Quiz</a>
+
+        <a href="gallery.html" data-en="Gallery" data-bn="গ্যালারি">Gallery</a>
+
+        <a href="#about" data-en="About" data-bn="আমাদের সম্পর্কে">About</a>
+
+        <a href="#contact" data-en="Contact" data-bn="যোগাযোগ">Contact</a>
+
     </nav>
+
+    <div class="header-actions">
+
+        <button id="languageBtn" class="action-btn" type="button">
+            বাংলা
+        </button>
+
+        <button id="themeBtn" class="action-btn" type="button" aria-label="Change theme">
+            ☀️
+        </button>
+
+        <button
+            class="menu-btn"
+            id="menuBtn"
+            type="button"
+            aria-label="Open menu"
+            aria-expanded="false">
+            ☰
+        </button>
+
+    </div>
 
 </header>
 
+
+<!-- HERO SECTION -->
+
 <main>
 
-    <!-- HOME -->
+<section class="hero" id="home">
 
-    <section class="hero" id="home">
+    <div class="hero-content">
 
-        <div class="hero-content">
+        <div class="status">
+            <span class="status-dot"></span>
+            YOUR DIGITAL PLATFORM
+        </div>
 
-            <div class="status">
-                <span class="status-dot"></span>
-                LEARN • PRACTICE • CREATE
-            </div>
+        <h1>
+            Your Platform.
+            <span class="green">Your Future.</span>
+        </h1>
 
-            <h1>
-                CODER <span class="green">RAJU.in</span>
-            </h1>
+        <p class="subtitle">
+            Learn • Play • Explore • Improve
+        </p>
 
-            <p class="subtitle">
-                Your Platform. Your Future.
-            </p>
+        <p class="hero-description"
+           data-en="Welcome to CODER RAJU.in. Explore coding education, exciting games, knowledge quizzes and creative projects in one place."
+           data-bn="CODER RAJU.in-এ স্বাগতম। এখানে একসঙ্গে শিখুন প্রোগ্রামিং, খেলুন গেম, অংশ নিন কুইজে এবং নতুন প্রজেক্ট তৈরি করুন।">
 
-            <p class="hero-description">
-                Welcome to CODER RAJU.in, a learning platform
-                for beginners who want to explore programming,
-                develop coding skills and build useful projects.
-            </p>
+            Welcome to CODER RAJU.in. Explore coding education,
+            exciting games, knowledge quizzes and creative
+            projects in one place.
 
-            <div class="hero-line"></div>
+        </p>
 
-            <a href="#courses" class="main-btn">
-                Explore Courses
+        <div class="hero-line"></div>
+
+        <div class="hero-buttons">
+
+            <a href="quiz.html" class="main-btn"
+               data-en="Explore Quiz"
+               data-bn="কুইজ খেলুন">
+                Explore Quiz
+            </a>
+
+            <a href="games.html" class="secondary-btn"
+               data-en="Play Games"
+               data-bn="গেম খেলুন">
+                Play Games
             </a>
 
         </div>
 
-        <div class="code-box">
+    </div>
 
-            <div class="code-header">
-                <div class="window-dots">
-                    <span></span>
-                    <span></span>
-                    <span></span>
-                </div>
-                <span>platform.html</span>
-            </div>
 
-            <div class="code-content">
-                <p><span class="code-gray">&lt;platform&gt;</span></p>
-                <p class="indent">
-                    <span class="code-purple">name</span>:
-                    <span class="code-green">"CODER RAJU.in"</span>
-                </p>
-                <p class="indent">
-                    <span class="code-purple">mission</span>:
-                    <span class="code-green">"Learn Coding"</span>
-                </p>
-                <p class="indent">
-                    <span class="code-purple">goal</span>:
-                    <span class="code-green">"Build Projects"</span>
-                </p>
-                <p><span class="code-gray">&lt;/platform&gt;</span></p>
+    <div class="code-box">
+
+        <div class="code-header">
+
+            <span>coder-raju.js</span>
+
+            <div class="window-dots">
+                <span></span>
+                <span></span>
+                <span></span>
             </div>
 
         </div>
 
-    </section>
+        <div class="code-content">
+
+            <p><span class="code-purple">const</span> platform = {</p>
+
+            <p class="indent">
+                name:
+                <span class="code-green">"CODER RAJU.in"</span>,
+            </p>
+
+            <p class="indent">
+                learn: <span class="code-green">true</span>,
+            </p>
+
+            <p class="indent">
+                play: <span class="code-green">true</span>,
+            </p>
+
+            <p class="indent">
+                explore: <span class="code-green">true</span>
+            </p>
+
+            <p>};</p>
+
+            <p class="code-gray">// Your journey starts here!</p>
+
+        </div>
+
+    </div>
+
+</section>
 
 
-    <!-- ABOUT -->
+<!-- FEATURES -->
 
-    <section class="content-section" id="about">
+<section class="content-section" id="features">
 
-        <div class="section-heading">
-            <span class="section-tag">ABOUT US</span>
-            <h2>About <span class="green">CODER RAJU.in</span></h2>
-            <p>Learn the purpose behind our platform.</p>
+    <div class="section-heading">
+
+        <span class="section-tag">EXPLORE PLATFORM</span>
+
+        <h2>
+            Everything in
+            <span class="green">One Place</span>
+        </h2>
+
+        <p>
+            Learn new skills, test your knowledge and enjoy
+            interactive entertainment.
+        </p>
+
+    </div>
+
+
+    <div class="card-grid">
+
+        <!-- QUIZ -->
+
+        <div class="content-card feature-card">
+
+            <div class="feature-icon">🧠</div>
+
+            <h3>Knowledge Quiz</h3>
+
+            <p>
+                Explore 2100+ questions from different
+                knowledge categories.
+            </p>
+
+            <span class="course-level">8 Categories</span>
+
+            <a href="quiz.html" class="card-link">
+                Explore Quiz →
+            </a>
+
+        </div>
+
+
+        <!-- GAMES -->
+
+        <div class="content-card feature-card">
+
+            <div class="feature-icon">🎮</div>
+
+            <h3>Online Games</h3>
+
+            <p>
+                Enjoy 10 exciting browser games and
+                challenge your personal high scores.
+            </p>
+
+            <span class="course-level">10 Games</span>
+
+            <a href="games.html" class="card-link">
+                Play Games →
+            </a>
+
+        </div>
+
+
+        <!-- CODING -->
+
+        <div class="content-card feature-card">
+
+            <div class="feature-icon">💻</div>
+
+            <h3>Learn Coding</h3>
+
+            <p>
+                Start learning HTML, CSS, JavaScript
+                and Python with beginner-friendly examples.
+            </p>
+
+            <span class="course-level">Beginner Friendly</span>
+
+            <a href="#courses" class="card-link">
+                Explore Courses →
+            </a>
+
+        </div>
+
+
+        <!-- GALLERY -->
+
+        <div class="content-card feature-card">
+
+            <div class="feature-icon">🖼️</div>
+
+            <h3>Photo Gallery</h3>
+
+            <p>
+                Explore pictures and visual content
+                from CODER RAJU.in.
+            </p>
+
+            <span class="course-level">Public Gallery</span>
+
+            <a href="gallery.html" class="card-link">
+                View Gallery →
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- COURSES -->
+
+<section class="content-section" id="courses">
+
+    <div class="section-heading">
+
+        <span class="section-tag">LEARNING ZONE</span>
+
+        <h2>
+            Learn
+            <span class="green">Programming</span>
+        </h2>
+
+        <p>
+            Begin your programming journey with
+            simple learning resources.
+        </p>
+
+    </div>
+
+
+    <div class="card-grid">
+
+        <div class="content-card course-card">
+
+            <span class="course-number">01</span>
+
+            <h3>HTML</h3>
+
+            <p>
+                Learn the structure of websites
+                and create your first webpage.
+            </p>
+
+            <span class="course-level">Beginner</span>
+
+        </div>
+
+
+        <div class="content-card course-card">
+
+            <span class="course-number">02</span>
+
+            <h3>CSS</h3>
+
+            <p>
+                Learn website design, colours,
+                layouts and responsive styling.
+            </p>
+
+            <span class="course-level">Beginner</span>
+
+        </div>
+
+
+        <div class="content-card course-card">
+
+            <span class="course-number">03</span>
+
+            <h3>JavaScript</h3>
+
+            <p>
+                Learn programming logic and
+                make websites interactive.
+            </p>
+
+            <span class="course-level">Beginner</span>
+
+        </div>
+
+
+        <div class="content-card course-card">
+
+            <span class="course-number">04</span>
+
+            <h3>Python</h3>
+
+            <p>
+                Learn Python basics, conditions,
+                loops and programming projects.
+            </p>
+
+            <span class="course-level">Beginner</span>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- QUIZ CATEGORIES -->
+
+<section class="content-section" id="quiz-categories">
+
+    <div class="section-heading">
+
+        <span class="section-tag">TEST YOUR KNOWLEDGE</span>
+
+        <h2>
+            Quiz
+            <span class="green">Categories</span>
+        </h2>
+
+        <p>
+            Explore different subjects and improve
+            your general knowledge.
+        </p>
+
+    </div>
+
+
+    <div class="card-grid">
+
+        <div class="content-card">
+            <h3>🌍 General Knowledge</h3>
+            <p>500+ Questions</p>
         </div>
 
         <div class="content-card">
-
-            <h3>Our Mission</h3>
-
-            <p>
-                CODER RAJU.in is a beginner-friendly educational
-                platform created to make learning programming
-                easier and more accessible.
-            </p>
-
-            <p>
-                Our goal is to help learners understand the
-                fundamentals of web development and programming
-                through clear explanations, practical examples
-                and project-based learning.
-            </p>
-
-            <h3>What We Focus On</h3>
-
-            <ul class="content-list">
-                <li>Learning HTML and website structure.</li>
-                <li>Understanding CSS and web design.</li>
-                <li>Exploring JavaScript programming.</li>
-                <li>Learning Python fundamentals.</li>
-                <li>Building beginner-friendly coding projects.</li>
-            </ul>
-
-            <h3>Our Vision</h3>
-
-            <p>
-                We aim to create a useful learning space where
-                beginners can develop their knowledge, practise
-                new skills and gradually build their own projects.
-            </p>
-
+            <h3>🔬 Science</h3>
+            <p>300+ Questions</p>
         </div>
 
-    </section>
-
-
-    <!-- COURSES -->
-
-    <section class="content-section" id="courses">
-
-        <div class="section-heading">
-            <span class="section-tag">LEARNING</span>
-            <h2>Explore Our <span class="green">Courses</span></h2>
-            <p>Start learning programming step by step.</p>
+        <div class="content-card">
+            <h3>📜 History</h3>
+            <p>250+ Questions</p>
         </div>
 
-        <div class="card-grid">
-
-            <article class="content-card course-card">
-                <span class="course-number">01</span>
-                <h3>HTML</h3>
-                <p>
-                    Learn how to structure web pages using
-                    HTML elements, headings, paragraphs,
-                    links, images, lists and forms.
-                </p>
-                <p class="course-level">Beginner Level</p>
-            </article>
-
-            <article class="content-card course-card">
-                <span class="course-number">02</span>
-                <h3>CSS</h3>
-                <p>
-                    Understand colours, backgrounds, spacing,
-                    borders, layouts, Flexbox and responsive
-                    website design.
-                </p>
-                <p class="course-level">Beginner Level</p>
-            </article>
-
-            <article class="content-card course-card">
-                <span class="course-number">03</span>
-                <h3>JavaScript</h3>
-                <p>
-                    Explore variables, data types, conditions,
-                    functions, events and basic website
-                    interactivity.
-                </p>
-                <p class="course-level">Beginner Level</p>
-            </article>
-
-            <article class="content-card course-card">
-                <span class="course-number">04</span>
-                <h3>Python</h3>
-                <p>
-                    Learn Python syntax, variables, operators,
-                    loops, functions, lists and beginner
-                    programming exercises.
-                </p>
-                <p class="course-level">Beginner Level</p>
-            </article>
-
+        <div class="content-card">
+            <h3>🗺️ Geography</h3>
+            <p>250+ Questions</p>
         </div>
 
-        <p class="section-note">
-            Course materials are being developed. New lessons
-            and practical examples will be added as they are
-            completed.
+        <div class="content-card">
+            <h3>💡 Technology</h3>
+            <p>250+ Questions</p>
+        </div>
+
+        <div class="content-card">
+            <h3>💻 Computer & Coding</h3>
+            <p>250+ Questions</p>
+        </div>
+
+        <div class="content-card">
+            <h3>⚽ Sports</h3>
+            <p>200+ Questions</p>
+        </div>
+
+        <div class="content-card">
+            <h3>🚀 Space</h3>
+            <p>100+ Questions</p>
+        </div>
+
+    </div>
+
+    <p class="section-note">
+        Quiz questions will be added in the Quiz Data section.
+    </p>
+
+    <div class="center-action">
+        <a href="quiz.html" class="main-btn">
+            Start Quiz
+        </a>
+    </div>
+
+</section>
+
+
+<!-- ABOUT -->
+
+<section class="content-section" id="about">
+
+    <div class="section-heading">
+
+        <span class="section-tag">ABOUT US</span>
+
+        <h2>
+            About
+            <span class="green">CODER RAJU.in</span>
+        </h2>
+
+    </div>
+
+    <div class="content-card about-card">
+
+        <p>
+            CODER RAJU.in is an educational and entertainment
+            platform designed to make learning more accessible
+            and enjoyable.
         </p>
 
-    </section>
-
-
-    <!-- PROJECTS -->
-
-    <section class="content-section" id="projects">
-
-        <div class="section-heading">
-            <span class="section-tag">PRACTICE</span>
-            <h2>Learning <span class="green">Projects</span></h2>
-            <p>Practise programming through small projects.</p>
-        </div>
-
-        <div class="card-grid">
-
-            <article class="content-card project-card">
-                <h3>Personal Portfolio</h3>
-                <p>
-                    Create a personal website to introduce
-                    yourself, display your skills and showcase
-                    your work using HTML and CSS.
-                </p>
-                <span class="project-tech">HTML • CSS</span>
-            </article>
-
-            <article class="content-card project-card">
-                <h3>Calculator</h3>
-                <p>
-                    Build a simple calculator interface and
-                    practise mathematical operations,
-                    buttons and JavaScript functions.
-                </p>
-                <span class="project-tech">HTML • CSS • JavaScript</span>
-            </article>
-
-            <article class="content-card project-card">
-                <h3>Number Guessing Game</h3>
-                <p>
-                    Practise conditions, loops and user input
-                    by creating a beginner-friendly number
-                    guessing game.
-                </p>
-                <span class="project-tech">Python</span>
-            </article>
-
-            <article class="content-card project-card">
-                <h3>To-Do List</h3>
-                <p>
-                    Learn how to create tasks, display them
-                    and manage a simple task list using
-                    JavaScript.
-                </p>
-                <span class="project-tech">HTML • CSS • JavaScript</span>
-            </article>
-
-        </div>
-
-        <p class="section-note">
-            These are project learning ideas. Detailed
-            tutorials and working source code will be
-            published separately.
+        <p>
+            Our platform brings together programming education,
+            knowledge quizzes, browser games and creative
+            digital content.
         </p>
 
-    </section>
+        <p>
+            Our goal is to encourage learning, creativity
+            and continuous improvement.
+        </p>
+
+        <h3>Your Platform. Your Future.</h3>
+
+    </div>
+
+</section>
 
 
-    <!-- CONTACT -->
+<!-- CONTACT -->
 
-    <section class="content-section" id="contact">
+<section class="content-section" id="contact">
 
-        <div class="section-heading">
-            <span class="section-tag">GET IN TOUCH</span>
-            <h2>Contact <span class="green">Us</span></h2>
-            <p>Connect with CODER RAJU.in.</p>
-        </div>
+    <div class="section-heading">
 
-        <div class="content-card contact-card">
+        <span class="section-tag">GET IN TOUCH</span>
 
-            <h3>Have a Question?</h3>
+        <h2>
+            Contact
+            <span class="green">Us</span>
+        </h2>
 
-            <p>
-                If you have questions, suggestions or feedback
-                about CODER RAJU.in, you can contact us through
-                our official Instagram page.
-            </p>
+        <p>
+            Follow CODER RAJU.in on Instagram
+            for updates and new content.
+        </p>
 
-            <a
-                href="https://www.instagram.com/coder_raju.in/"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="main-btn">
-                Contact on Instagram
-            </a>
+    </div>
 
-        </div>
 
-    </section>
+    <div class="content-card contact-card">
+
+        <div class="feature-icon">📸</div>
+
+        <h3>Instagram</h3>
+
+        <p>
+            Follow our official Instagram profile.
+        </p>
+
+        <a
+            href="https://www.instagram.com/coder_raju.in/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="main-btn">
+
+            @coder_raju.in
+
+        </a>
+
+    </div>
+
+</section>
 
 </main>
 
@@ -346,34 +556,56 @@
 <footer class="footer">
 
     <div class="footer-logo">
+
+        <span class="logo-icon">&lt;/&gt;</span>
         CODER <span class="green">RAJU.in</span>
+
     </div>
 
     <p>Your Platform. Your Future.</p>
 
     <div class="footer-links">
+
+        <a href="index.html">Home</a>
+
+        <a href="games.html">Games</a>
+
+        <a href="quiz.html">Quiz</a>
+
+        <a href="gallery.html">Gallery</a>
+
         <a href="privacy-policy.html">Privacy Policy</a>
-        <a href="terms.html">Terms &amp; Conditions</a>
-        <a href="#about">About Us</a>
-        <a href="#contact">Contact Us</a>
+
+        <a href="terms.html">Terms & Conditions</a>
+
+        <a href="SECURITY.md">Security</a>
+
     </div>
 
     <div class="social-links">
+
         <a
             href="https://www.instagram.com/coder_raju.in/"
             target="_blank"
             rel="noopener noreferrer">
-            Instagram
+
+            Instagram: @coder_raju.in
+
         </a>
 
     </div>
 
     <p class="copyright">
-        © <span id="year"></span> CODER RAJU.in. All rights reserved.
+        © <span id="year">2026</span> CODER RAJU.in.
+        All Rights Reserved.
     </p>
 
 </footer>
 
+
+<!-- JAVASCRIPT -->
+
+<script src="js/language.js"></script>
 <script src="js/app.js"></script>
 
 </body>
