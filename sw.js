@@ -1,44 +1,52 @@
 
-const CACHE_NAME = "coder-raju-v1";
+const CACHE_NAME = "coder-raju-v2";
 
-const FILES_TO_CACHE = [
+const CORE_FILES = [
   "./",
-  "./index.html",
+  "./index.html"
+];
+
+const EXTRA_FILES = [
   "./css/style.css",
   "./js/app.js",
   "./js/language.js",
   "./manifest.json"
 ];
 
-// Install
 self.addEventListener("install", event => {
   event.waitUntil(
-    caches.open(CACHE_NAME).then(cache => {
-      return cache.addAll(FILES_TO_CACHE);
+    caches.open(CACHE_NAME).then(async cache => {
+      await cache.addAll(CORE_FILES);
+
+      await Promise.all(
+        EXTRA_FILES.map(file =>
+          cache.add(file).catch(error => {
+            console.warn("Optional file not cached:", file);
+          })
+        )
+      );
     })
   );
 
   self.skipWaiting();
 });
 
-// Activate
 self.addEventListener("activate", event => {
   event.waitUntil(
-    caches.keys().then(keys => {
-      return Promise.all(
+    caches.keys().then(keys =>
+      Promise.all(
         keys.map(key => {
           if (key !== CACHE_NAME) {
             return caches.delete(key);
           }
         })
-      );
-    })
+      )
+    )
   );
 
   self.clients.claim();
 });
 
-// Fetch
 self.addEventListener("fetch", event => {
   if (event.request.method !== "GET") return;
 
@@ -49,7 +57,7 @@ self.addEventListener("fetch", event => {
   event.respondWith(
     fetch(event.request)
       .then(response => {
-        if (response && response.status === 200) {
+        if (response.ok) {
           const copy = response.clone();
 
           caches.open(CACHE_NAME).then(cache => {
@@ -59,14 +67,14 @@ self.addEventListener("fetch", event => {
 
         return response;
       })
-      .catch(() => {
-        return caches.match(event.request).then(cached => {
-          if (cached) return cached;
+      .catch(async () => {
+        const cached = await caches.match(event.request);
 
-          if (event.request.mode === "navigate") {
-            return caches.match("./index.html");
-          }
-        });
+        if (cached) return cached;
+
+        if (event.request.mode === "navigate") {
+          return caches.match("./index.html");
+        }
       })
   );
 });
