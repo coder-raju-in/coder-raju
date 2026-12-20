@@ -25,9 +25,16 @@ space(){let c=addStage("canvas","");c.width=320;c.height=350;let ctx=c.getContex
 $("#gameGrid").onclick=e=>{let b=e.target.closest("[data-play]");if(b)open(b.dataset.play)};$("#close").onclick=()=>{$("#modal").hidden=true;stop()};$("#modal").onclick=e=>{if(e.target===$("#modal")){$("#modal").hidden=true;stop()}};$("#restart").onclick=()=>open(id);$("#pause").onclick=()=>{paused=!paused;$("#pause").textContent=paused?"Resume":"Pause";status(paused?"Paused":"Playing")};
 $("#search").oninput=e=>document.querySelectorAll(".game-card").forEach(c=>c.hidden=!c.dataset.name.includes(e.target.value.toLowerCase()));
 $("#reset").onclick=()=>{if(confirm("Clear your local game progress?")){data={points:0,played:0,wins:0,history:[],high:{}};save()}};
-$("#languageBtn").onclick=()=>{let l=document.documentElement.lang==="bn"?"en":"bn";document.documentElement.lang=l;document.querySelectorAll("[data-en][data-bn]").forEach(n=>n.textContent=n.dataset[l]);$("#languageBtn").textContent=l==="bn"?"English":"বাংলা"};
-$("#themeBtn").onclick=()=>{let l=document.body.classList.toggle("light-theme");localStorage.setItem("coderRajuTheme",l?"light":"dark")};
-let theme=localStorage.getItem("coderRajuTheme");if(theme==="light")document.body.classList.add("light-theme");
-let menu=$("#menuBtn"),nav=$("#nav");if(menu&&nav)menu.onclick=()=>{let v=nav.classList.toggle("active");menu.setAttribute("aria-expanded",v);menu.textContent=v?"✕":"☰"};
-$("#year").textContent=new Date().getFullYear();render();
+
+// Language, Theme and Mobile Menu are controlled
+// by js/language.js and js/app.js.
+// Do not add duplicate click handlers here.
+
+const yearElement = $("#year");
+
+if (yearElement) {
+    yearElement.textContent = new Date().getFullYear();
+}
+
+render();
 })();
