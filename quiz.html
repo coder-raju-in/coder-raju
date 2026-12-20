@@ -1,0 +1,477 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Quiz Zone | CODER RAJU.in</title>
+
+    <meta name="description" content="Learn and test your knowledge with quizzes in Bengali and English on CODER RAJU.in.">
+
+    <meta name="theme-color" content="#07111d">
+
+    <link rel="manifest" href="manifest.json">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/quiz.css">
+
+    <link rel="icon" href="assets/icons/icon-192.png">
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header class="header">
+
+    <div class="container nav-container">
+
+        <a href="index.html" class="logo">
+            &lt;/&gt; CODER RAJU.in
+        </a>
+
+        <nav class="nav" id="nav">
+
+            <a href="index.html" data-en="Home" data-bn="হোম">Home</a>
+
+            <a href="games.html" data-en="Games" data-bn="গেমস">Games</a>
+
+            <a href="quiz.html" class="active" data-en="Quiz" data-bn="কুইজ">Quiz</a>
+
+            <a href="gallery.html" data-en="Gallery" data-bn="গ্যালারি">Gallery</a>
+
+            <a href="index.html#about" data-en="About" data-bn="আমাদের সম্পর্কে">About</a>
+
+            <a href="index.html#contact" data-en="Contact" data-bn="যোগাযোগ">Contact</a>
+
+        </nav>
+
+        <div class="header-actions">
+
+            <button id="languageBtn" class="action-btn">
+                বাংলা
+            </button>
+
+            <button id="themeBtn" class="action-btn">
+                ☀️
+            </button>
+
+            <button id="menuBtn" class="menu-btn" aria-label="Open Menu" aria-expanded="false">
+                ☰
+            </button>
+
+        </div>
+
+    </div>
+
+</header>
+
+
+<!-- QUIZ HERO -->
+<section class="quiz-hero">
+
+    <div class="container">
+
+        <div class="quiz-hero-content">
+
+            <span class="quiz-label"
+                data-en="TEST YOUR KNOWLEDGE"
+                data-bn="নিজের জ্ঞান যাচাই করো">
+                TEST YOUR KNOWLEDGE
+            </span>
+
+            <h1 data-en="Welcome to Quiz Zone"
+                data-bn="কুইজ জোনে স্বাগতম">
+                Welcome to Quiz Zone
+            </h1>
+
+            <p data-en="Learn something new every day. Challenge yourself with thousands of questions."
+               data-bn="প্রতিদিন নতুন কিছু শেখো। হাজার হাজার প্রশ্নের মাধ্যমে নিজের জ্ঞান যাচাই করো।">
+                Learn something new every day. Challenge yourself with thousands of questions.
+            </p>
+
+            <div class="quiz-stats">
+
+                <div class="quiz-stat">
+                    <h2>2100+</h2>
+                    <p data-en="Questions" data-bn="প্রশ্ন">Questions</p>
+                </div>
+
+                <div class="quiz-stat">
+                    <h2>08</h2>
+                    <p data-en="Categories" data-bn="বিভাগ">Categories</p>
+                </div>
+
+                <div class="quiz-stat">
+                    <h2>02</h2>
+                    <p data-en="Languages" data-bn="ভাষা">Languages</p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- QUIZ CATEGORIES -->
+<main class="container quiz-main">
+
+    <section class="quiz-section">
+
+        <div class="section-heading">
+
+            <h2 data-en="Choose Your Category"
+                data-bn="তোমার পছন্দের বিভাগ বেছে নাও">
+                Choose Your Category
+            </h2>
+
+            <p data-en="Select a subject and start learning."
+               data-bn="একটি বিষয় বেছে নিয়ে শেখা শুরু করো।">
+                Select a subject and start learning.
+            </p>
+
+        </div>
+
+
+        <div class="quiz-category-grid">
+
+            <!-- GENERAL KNOWLEDGE -->
+            <div class="quiz-card">
+
+                <div class="quiz-icon">🌍</div>
+
+                <h3 data-en="General Knowledge"
+                    data-bn="সাধারণ জ্ঞান">
+                    General Knowledge
+                </h3>
+
+                <p data-en="500+ Questions"
+                   data-bn="৫০০+ প্রশ্ন">
+                    500+ Questions
+                </p>
+
+                <button class="quiz-start-btn"
+                    data-category="gk"
+                    data-en="Start Quiz"
+                    data-bn="কুইজ শুরু করো">
+                    Start Quiz
+                </button>
+
+            </div>
+
+
+            <!-- SCIENCE -->
+            <div class="quiz-card">
+
+                <div class="quiz-icon">🔬</div>
+
+                <h3 data-en="Science"
+                    data-bn="বিজ্ঞান">
+                    Science
+                </h3>
+
+                <p data-en="300+ Questions"
+                   data-bn="৩০০+ প্রশ্ন">
+                    300+ Questions
+                </p>
+
+                <button class="quiz-start-btn"
+                    data-category="science"
+                    data-en="Start Quiz"
+                    data-bn="কুইজ শুরু করো">
+                    Start Quiz
+                </button>
+
+            </div>
+
+
+            <!-- HISTORY -->
+            <div class="quiz-card">
+
+                <div class="quiz-icon">📜</div>
+
+                <h3 data-en="History"
+                    data-bn="ইতিহাস">
+                    History
+                </h3>
+
+                <p data-en="250+ Questions"
+                   data-bn="২৫০+ প্রশ্ন">
+                    250+ Questions
+                </p>
+
+                <button class="quiz-start-btn"
+                    data-category="history"
+                    data-en="Start Quiz"
+                    data-bn="কুইজ শুরু করো">
+                    Start Quiz
+                </button>
+
+            </div>
+
+
+            <!-- GEOGRAPHY -->
+            <div class="quiz-card">
+
+                <div class="quiz-icon">🗺️</div>
+
+                <h3 data-en="Geography"
+                    data-bn="ভূগোল">
+                    Geography
+                </h3>
+
+                <p data-en="250+ Questions"
+                   data-bn="২৫০+ প্রশ্ন">
+                    250+ Questions
+                </p>
+
+                <button class="quiz-start-btn"
+                    data-category="geography"
+                    data-en="Start Quiz"
+                    data-bn="কুইজ শুরু করো">
+                    Start Quiz
+                </button>
+
+            </div>
+
+
+            <!-- TECHNOLOGY -->
+            <div class="quiz-card">
+
+                <div class="quiz-icon">💻</div>
+
+                <h3 data-en="Technology"
+                    data-bn="প্রযুক্তি">
+                    Technology
+                </h3>
+
+                <p data-en="250+ Questions"
+                   data-bn="২৫০+ প্রশ্ন">
+                    250+ Questions
+                </p>
+
+                <button class="quiz-start-btn"
+                    data-category="technology"
+                    data-en="Start Quiz"
+                    data-bn="কুইজ শুরু করো">
+                    Start Quiz
+                </button>
+
+            </div>
+
+
+            <!-- COMPUTER -->
+            <div class="quiz-card">
+
+                <div class="quiz-icon">⌨️</div>
+
+                <h3 data-en="Computer & Coding"
+                    data-bn="কম্পিউটার ও কোডিং">
+                    Computer & Coding
+                </h3>
+
+                <p data-en="250+ Questions"
+                   data-bn="২৫০+ প্রশ্ন">
+                    250+ Questions
+                </p>
+
+                <button class="quiz-start-btn"
+                    data-category="computer"
+                    data-en="Start Quiz"
+                    data-bn="কুইজ শুরু করো">
+                    Start Quiz
+                </button>
+
+            </div>
+
+
+            <!-- SPORTS -->
+            <div class="quiz-card">
+
+                <div class="quiz-icon">🏆</div>
+
+                <h3 data-en="Sports"
+                    data-bn="খেলাধুলা">
+                    Sports
+                </h3>
+
+                <p data-en="200+ Questions"
+                   data-bn="২০০+ প্রশ্ন">
+                    200+ Questions
+                </p>
+
+                <button class="quiz-start-btn"
+                    data-category="sports"
+                    data-en="Start Quiz"
+                    data-bn="কুইজ শুরু করো">
+                    Start Quiz
+                </button>
+
+            </div>
+
+
+            <!-- SPACE -->
+            <div class="quiz-card">
+
+                <div class="quiz-icon">🚀</div>
+
+                <h3 data-en="Space"
+                    data-bn="মহাকাশ">
+                    Space
+                </h3>
+
+                <p data-en="100+ Questions"
+                   data-bn="১০০+ প্রশ্ন">
+                    100+ Questions
+                </p>
+
+                <button class="quiz-start-btn"
+                    data-category="space"
+                    data-en="Start Quiz"
+                    data-bn="কুইজ শুরু করো">
+                    Start Quiz
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- DIFFICULTY -->
+    <section class="quiz-section difficulty-section">
+
+        <div class="section-heading">
+
+            <h2 data-en="Choose Difficulty"
+                data-bn="প্রশ্নের কঠিনতা বেছে নাও">
+                Choose Difficulty
+            </h2>
+
+            <p data-en="Choose your preferred difficulty level."
+               data-bn="তোমার পছন্দমতো কঠিনতার স্তর বেছে নাও।">
+                Choose your preferred difficulty level.
+            </p>
+
+        </div>
+
+        <div class="difficulty-grid">
+
+            <div class="difficulty-card easy">
+                <h3 data-en="Easy" data-bn="সহজ">Easy</h3>
+                <p data-en="5 Points" data-bn="৫ পয়েন্ট">5 Points</p>
+            </div>
+
+            <div class="difficulty-card medium">
+                <h3 data-en="Medium" data-bn="মাঝারি">Medium</h3>
+                <p data-en="10 Points" data-bn="১০ পয়েন্ট">10 Points</p>
+            </div>
+
+            <div class="difficulty-card hard">
+                <h3 data-en="Hard" data-bn="কঠিন">Hard</h3>
+                <p data-en="20 Points" data-bn="২০ পয়েন্ট">20 Points</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- PERSONAL SCORE -->
+    <section class="quiz-section personal-score">
+
+        <div class="section-heading">
+
+            <h2 data-en="Your Quiz Progress"
+                data-bn="তোমার কুইজের অগ্রগতি">
+                Your Quiz Progress
+            </h2>
+
+            <p data-en="Your personal progress is saved on this device."
+               data-bn="তোমার ব্যক্তিগত অগ্রগতি এই ডিভাইসে সংরক্ষিত থাকবে।">
+                Your personal progress is saved on this device.
+            </p>
+
+        </div>
+
+        <div class="progress-grid">
+
+            <div class="progress-card">
+                <h3 id="quizTotalPoints">0</h3>
+                <p data-en="Total Points" data-bn="মোট পয়েন্ট">Total Points</p>
+            </div>
+
+            <div class="progress-card">
+                <h3 id="quizPlayed">0</h3>
+                <p data-en="Quizzes Played" data-bn="খেলা কুইজ">Quizzes Played</p>
+            </div>
+
+            <div class="progress-card">
+                <h3 id="quizLevel">1</h3>
+                <p data-en="Current Level" data-bn="বর্তমান লেভেল">Current Level</p>
+            </div>
+
+        </div>
+
+    </section>
+
+</main>
+
+
+<!-- FOOTER -->
+<footer class="footer">
+
+    <div class="container">
+
+        <h2>&lt;/&gt; CODER RAJU.in</h2>
+
+        <p data-en="Your Platform. Your Future."
+           data-bn="তোমার প্ল্যাটফর্ম। তোমার ভবিষ্যৎ।">
+            Your Platform. Your Future.
+        </p>
+
+        <div class="footer-links">
+
+            <a href="index.html">Home</a>
+            <a href="games.html">Games</a>
+            <a href="quiz.html">Quiz</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="privacy-policy.html">Privacy</a>
+            <a href="terms.html">Terms</a>
+
+        </div>
+
+        <p>
+            Instagram:
+            <a href="https://www.instagram.com/coder_raju.in/"
+               target="_blank"
+               rel="noopener noreferrer">
+                @coder_raju.in
+            </a>
+        </p>
+
+        <p>
+            © <span id="year"></span> CODER RAJU.in
+        </p>
+
+    </div>
+
+</footer>
+
+
+
+<script src="js/language.js"></script>
+<script src="js/app.js"></script>
+
+<script src="js/quiz-data.js"></script>
+<script src="js/quiz-gk-100.js"></script>
+<script src="js/quiz-questions.js"></script>
+
+<script src="js/quiz.js"></script>
+
+
+</body>
+</html>
