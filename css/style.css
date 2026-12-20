@@ -1035,8 +1035,9 @@ a:focus-visible {
     }
 }
 
+
 /* =================================
-   PREMIUM MOBILE MENU
+   CODER RAJU.in - MOBILE MENU
 ================================= */
 
 .menu-btn {
@@ -1059,9 +1060,14 @@ a:focus-visible {
 }
 
 @media (max-width: 768px) {
+    .header {
+        position: sticky;
+    }
 
-    header {
-        position: relative;
+    .menu-btn {
+        display: flex;
+        align-items: center;
+        justify-content: center;
     }
 
     #nav {
@@ -1072,7 +1078,7 @@ a:focus-visible {
         transform: translateY(-10px);
 
         position: absolute;
-        top: calc(100% + 10px);
+        top: 100%;
         left: 12px;
         right: 12px;
         width: auto;
@@ -1082,8 +1088,8 @@ a:focus-visible {
         gap: 5px;
 
         padding: 12px;
-        background: rgba(7, 17, 29, 0.97);
-        border: 1px solid rgba(0, 207, 255, 0.25);
+        background: var(--card);
+        border: 1px solid var(--border);
         border-radius: 16px;
 
         box-shadow: 0 12px 35px rgba(0, 0, 0, 0.4);
@@ -1107,32 +1113,24 @@ a:focus-visible {
         width: 100%;
         padding: 13px 16px;
         border-radius: 9px;
-        color: #e8f4ff;
+        color: var(--muted);
         text-align: left;
         text-decoration: none;
-        transition: 0.2s ease;
     }
 
     #nav a:hover {
         background: rgba(0, 207, 255, 0.12);
         color: #00CFFF;
-        padding-left: 23px;
-    }
-
-    .menu-btn {
-        display: flex !important;
-        align-items: center;
-        justify-content: center;
     }
 }
 
 @media (min-width: 769px) {
     .menu-btn {
-        display: none !important;
+        display: none;
     }
 
     #nav {
-        display: flex !important;
+        display: flex;
         visibility: visible;
         opacity: 1;
         pointer-events: auto;
