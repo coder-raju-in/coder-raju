@@ -4,107 +4,66 @@
    LANGUAGE SYSTEM
 ===================================== */
 
+(function () {
+  "use strict";
 
-/* =====================================
-   1. LANGUAGE BUTTON
-===================================== */
+  const languageBtn = document.getElementById("languageBtn");
 
-const languageBtn = document.getElementById("languageBtn");
-
-
-/* =====================================
-   2. CHANGE LANGUAGE
-===================================== */
-
-function changeLanguage(language) {
+  function changeLanguage(language) {
+    language = language === "bn" ? "bn" : "en";
 
     document.documentElement.lang = language;
 
-    const elements = document.querySelectorAll("[data-en][data-bn]");
-
-    elements.forEach(function (element) {
-
-        if (language === "bn") {
-
-            element.textContent = element.dataset.bn;
-
-        } else {
-
-            element.textContent = element.dataset.en;
-
-        }
-
-    });
-
-
-    /* UPDATE BUTTON */
+    document.querySelectorAll("[data-en][data-bn]")
+      .forEach(function (element) {
+        element.textContent =
+          language === "bn"
+            ? element.dataset.bn
+            : element.dataset.en;
+      });
 
     if (languageBtn) {
-
-        languageBtn.textContent =
-            language === "bn" ? "English" : "বাংলা";
-
+      languageBtn.textContent =
+        language === "bn" ? "English" : "বাংলা";
     }
-
-
-    /* SAVE LANGUAGE */
 
     try {
-
-        localStorage.setItem("coderRajuLanguage", language);
-
+      localStorage.setItem("coderRajuLanguage", language);
     } catch (error) {
-
-        console.warn("Language preference could not be saved.");
-
+      console.warn("Language preference could not be saved.");
     }
 
-}
+    document.dispatchEvent(
+      new CustomEvent("coderRajuLanguageChanged", {
+        detail: { language: language }
+      })
+    );
+  }
 
+  let savedLanguage = "en";
 
-/* =====================================
-   3. LOAD SAVED LANGUAGE
-===================================== */
-
-let savedLanguage = "en";
-
-try {
-
+  try {
     savedLanguage =
-        localStorage.getItem("coderRajuLanguage") || "en";
-
-} catch (error) {
-
+      localStorage.getItem("coderRajuLanguage") || "en";
+  } catch (error) {
     console.warn("Saved language unavailable.");
+  }
 
-}
+  changeLanguage(savedLanguage);
 
-changeLanguage(savedLanguage);
-
-
-/* =====================================
-   4. LANGUAGE BUTTON CLICK
-===================================== */
-
-if (languageBtn) {
-
+  if (languageBtn) {
     languageBtn.addEventListener("click", function () {
+      const currentLanguage =
+        document.documentElement.lang;
 
-        const currentLanguage =
-            document.documentElement.lang;
-
-        const nextLanguage =
-            currentLanguage === "en" ? "bn" : "en";
-
-        changeLanguage(nextLanguage);
-
+      changeLanguage(
+        currentLanguage === "en" ? "bn" : "en"
+      );
     });
+  }
 
-}
+  window.changeLanguage = changeLanguage;
 
+  console.log("CODER RAJU.in language system loaded.");
 
-/* =====================================
-   5. LANGUAGE SYSTEM READY
-===================================== */
-
-console.log("CODER RAJU.in language system loaded.");
+})();
