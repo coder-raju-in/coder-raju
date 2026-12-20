@@ -1,0 +1,28 @@
+/* Games section — CODER RAJU.in */
+:root{--gbg:#07111d;--gpanel:#0d1c2b;--gtext:#eaf5ff;--gmuted:#9db1c4;--cyan:#00cfff;--line:rgba(0,207,255,.2)}
+body{background:var(--gbg);color:var(--gtext)}body.light-theme{--gbg:#f3f7fb;--gpanel:#fff;--gtext:#102033;--gmuted:#52677b;--line:rgba(0,100,160,.2);background:var(--gbg);color:var(--gtext)}
+.games-main{max-width:1150px;margin:auto;padding:35px 18px 55px}.games-hero{text-align:center;padding:35px 8px}.games-hero span{color:var(--cyan);font-weight:800;letter-spacing:2px;font-size:.75rem}.games-hero h1{font-size:clamp(2.3rem,6vw,3.5rem);margin:10px}.games-hero p{color:var(--gmuted)}
+.player-panel{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:15px 0 25px}.player-panel div,.game-card,.progress{background:var(--gpanel);border:1px solid var(--line);border-radius:15px;padding:16px}.player-panel small{display:block;color:var(--gmuted);text-transform:uppercase;font-size:.7rem}.player-panel strong{font-size:1.8rem;color:var(--cyan)}
+.toolbar{display:flex;gap:10px;margin:20px 0}.toolbar input,.toolbar select{padding:12px;border-radius:9px;border:1px solid var(--line);background:var(--gpanel);color:var(--gtext);font:inherit}.toolbar input{flex:1}
+.games-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.game-card{text-align:center}.game-card>div{font-size:3rem;background:linear-gradient(135deg,#10283d,#091522);border-radius:10px;padding:18px}.game-card h2{font-size:1.1rem}.game-card p{color:var(--gmuted);min-height:22px}.game-card button,.stage button,.dialog footer button{border:0;border-radius:8px;background:var(--cyan);color:#07111d;padding:10px 15px;font-weight:800;cursor:pointer}
+.progress{margin-top:35px}.progress small{display:block;color:var(--gmuted);margin-top:12px}.progress li{line-height:1.8;color:var(--gmuted)}.reset{background:transparent!important;color:var(--gmuted)!important;border:1px solid var(--line)!important;padding:9px 12px;border-radius:8px}
+.modal{position:fixed;inset:0;background:var(--gbg);z-index:9999;display:block;padding:0;width:100%;height:100%;height:100dvh;overflow:hidden}.modal[hidden]{display:none}.dialog{width:100%;height:100%;height:100dvh;max-height:none;max-width:none;box-sizing:border-box;overflow:auto;background:var(--gpanel);color:var(--gtext);border:0;border-radius:0;padding:clamp(14px,2.5vw,30px);display:flex;flex-direction:column}.dialog header{flex:0 0 auto}.dialog>p{flex:0 0 auto}.stage{flex:1 1 auto;min-height:0;width:100%;padding:12px 0;box-sizing:border-box}.stage canvas{width:min( min(78vw, 72vh), 680px);height:auto;max-height:68vh;object-fit:contain}.stage .grid{width:min( min(78vw, 72vh), 560px)}.dialog footer{flex:0 0 auto;padding:12px 0 calc(8px + env(safe-area-inset-bottom))}.dialog header{display:flex;justify-content:space-between;align-items:center}.dialog header button{font-size:2rem;background:none;color:var(--gtext);border:0}.dialog>p{color:var(--cyan)}.stage{min-height:220px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;text-align:center}.stage input{padding:11px;border-radius:8px;border:1px solid var(--line);background:var(--gbg);color:var(--gtext);max-width:220px}.dialog footer{display:flex;justify-content:center;gap:10px}.stage .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:7px;width:min(320px,100%)}.stage .grid button{min-height:55px;font-size:1.2rem}.stage canvas{max-width:100%;background:#07111d;border-radius:10px;touch-action:none}.stage .pad{display:flex;gap:6px;flex-wrap:wrap;justify-content:center}.stage .pad button{background:#17344a;color:var(--gtext)}.games-footer{text-align:center;padding:25px;color:var(--gmuted)}.games-footer a{color:var(--cyan)}
+@media(max-width:800px){.games-grid{grid-template-columns:repeat(2,1fr)}}@media(max-width:560px){.games-grid{grid-template-columns:1fr}.player-panel{grid-template-columns:repeat(2,1fr)}.toolbar{flex-wrap:wrap}.toolbar input,.toolbar select{width:100%}.games-main{padding:18px 12px 40px}}
+
+/* Full-screen game play layout, responsive to the current device */
+@media (max-width: 700px) {
+  .dialog { padding: 12px 12px calc(10px + env(safe-area-inset-bottom)); }
+  .dialog header h2 { font-size: 1.15rem; }
+  .stage { gap: 10px; }
+  .stage canvas { width: min(92vw, 58vh); max-height: 58vh; }
+  .stage .grid { width: min(92vw, 58vh); gap: 6px; }
+  .stage .grid button { min-height: clamp(48px, 11vw, 72px); }
+  .stage input { width: min(80vw, 300px); max-width: none; box-sizing: border-box; }
+  .stage .pad button { min-width: 54px; min-height: 44px; }
+}
+@media (min-width: 701px) {
+  .dialog { padding: 22px clamp(24px, 5vw, 72px); }
+  .stage { gap: 16px; }
+  .stage .grid { width: min(65vw, 620px); }
+  .stage .grid button { min-height: clamp(60px, 10vh, 100px); font-size: clamp(1.3rem, 2vw, 2rem); }
+}
