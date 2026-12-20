@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#07111d"><title>Games | CODER RAJU.in</title>
+<link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/games.css">
+</head>
+<body>
+<header class="site-header">
+<a class="logo" href="index.html">&lt;/&gt; CODER RAJU.in</a>
+<nav id="nav"><a href="index.html">Home</a><a href="games.html">Games</a><a href="quiz.html">Quiz</a><a href="gallery.html">Gallery</a><a href="index.html#about">About</a><a href="index.html#contact">Contact</a></nav>
+<div class="header-actions"><button class="action-btn" id="languageBtn">বাংলা</button><button class="action-btn" id="themeBtn">☀️</button><button class="menu-btn" id="menuBtn" aria-expanded="false">☰</button></div>
+</header>
+<main class="games-main">
+<section class="games-hero"><span>PLAY • LEARN • IMPROVE</span><h1 data-en="Game Zone" data-bn="গেম জোন">Game Zone</h1><p data-en="10 free browser games. Play, collect points and beat your records." data-bn="১০টি বিনামূল্যের গেম খেলো, পয়েন্ট অর্জন করো এবং নিজের রেকর্ড ভাঙো।">10 free browser games. Play, collect points and beat your records.</p></section>
+<section class="player-panel"><div><small>Total points</small><strong id="points">0</strong></div><div><small>Player level</small><strong id="level">1</strong></div><div><small>Games played</small><strong id="played">0</strong></div><div><small>Badges</small><strong id="badges">0</strong></div></section>
+<div class="toolbar"><input id="search" placeholder="Search games..." aria-label="Search games"><select id="difficulty"><option value="easy">Easy</option><option value="medium">Medium</option><option value="hard">Hard</option></select></div>
+<section class="games-grid" id="gameGrid">
+<article class="game-card" data-id="brain" data-name="brain puzzle"><div>🧠</div><h2>Brain Puzzle</h2><p>Quick logic questions</p><button data-play="brain">Play now</button></article>
+<article class="game-card" data-id="memory" data-name="memory match"><div>🃏</div><h2>Memory Match</h2><p>Find matching pairs</p><button data-play="memory">Play now</button></article>
+<article class="game-card" data-id="number" data-name="number challenge"><div>🔢</div><h2>Number Challenge</h2><p>Guess the hidden number</p><button data-play="number">Play now</button></article>
+<article class="game-card" data-id="math" data-name="math master"><div>➗</div><h2>Math Master</h2><p>Answer arithmetic challenges</p><button data-play="math">Play now</button></article>
+<article class="game-card" data-id="word" data-name="word puzzle"><div>🔤</div><h2>Word Puzzle</h2><p>Unscramble a word</p><button data-play="word">Play now</button></article>
+<article class="game-card" data-id="ttt" data-name="tic tac toe"><div>⭕</div><h2>Tic Tac Toe</h2><p>Play against the computer</p><button data-play="ttt">Play now</button></article>
+<article class="game-card" data-id="snake" data-name="snake game"><div>🐍</div><h2>Snake Game</h2><p>Eat food and grow</p><button data-play="snake">Play now</button></article>
+<article class="game-card" data-id="2048" data-name="2048 puzzle"><div>🔢</div><h2>2048 Puzzle</h2><p>Combine matching tiles</p><button data-play="2048">Play now</button></article>
+<article class="game-card" data-id="reaction" data-name="reaction test"><div>⚡</div><h2>Reaction Test</h2><p>Test your response time</p><button data-play="reaction">Play now</button></article>
+<article class="game-card" data-id="space" data-name="space adventure"><div>🚀</div><h2>Space Adventure</h2><p>Dodge asteroids and collect stars</p><button data-play="space">Play now</button></article>
+</section>
+<section class="progress"><h2>Achievements</h2><p id="achievementText">Play games to unlock badges.</p><h3>Recent history</h3><ol id="history"><li>No games played yet.</li></ol><button id="reset" class="reset">Reset local progress</button><small>Progress is stored only in this browser on this device. It is not a public leaderboard.</small></section>
+</main>
+<div class="modal" id="modal" hidden><section class="dialog" role="dialog" aria-modal="true"><header><h2 id="gameTitle">Game</h2><button id="close" aria-label="Close">×</button></header><p id="status">Ready</p><div id="stage" class="stage"></div><footer><button id="restart">Restart</button><button id="pause">Pause</button></footer></section></div>
+<footer class="games-footer">© <span id="year"></span> CODER RAJU.in · <a href="https://www.instagram.com/coder_raju.in/">Instagram @coder_raju.in</a></footer>
+<script src="js/games.js"></script>
+</body></html>
